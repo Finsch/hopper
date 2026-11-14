@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# cocotb / Verilator build outputs
+sim_build/
+results.xml
+*.fst
+*.vcd
+obj_dir/
+
+# Compiled RISC-V programs (always rebuilt from source)
+*.o
+*.elf
+*.bin
+*.dump
+*.hex
+
+# Editors / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local caches (prebuilt tools for Claude's sandbox)
+.cache/
