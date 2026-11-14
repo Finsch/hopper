@@ -1,4 +1,4 @@
-Building a risc-v rv32i processor and SoC from scratch using SystemVerilog, verified with Verilator + cocotb, and targeted for FPGA implementation. 
+A RISC-V RV32I processor and SoC using SystemVerilog, verified with Verilator + cocotb, and targeted for FPGA implementation. 
 
 This is a learning project, each step is documented in `docs/`.
 
