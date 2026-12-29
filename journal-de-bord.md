@@ -3,9 +3,12 @@
 
 
 # TODO.
-- review the set-up toolchain (Verilator, cocotb, GCC RISC-V)
-- review the roadmap
-- clarify the 1st deliverable (docs/01-rv32i-isa.md)
+0. [x] toolchain setup & test
+
+1. [ ] RISC-V ISA (pen and paper)
+
+2. [ ] 
+
 
 # get started. 
 
@@ -288,7 +291,49 @@ In short: the `verilator_cocotb` sanity check proves that we know how to simulat
 [notes](arxiv/notes/sanity-riscv-gcc.md)
 
 
-#### step 3 : RV32I **ISA**. (pen and paper)
+
+```bash
+pablo@Ink:~/hopper/sanity/riscv_gcc$ cat sum.dump
+ 
+sum.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:   00010137                lui     sp,0x10
+   4:   00000097                auipc   ra,0x0
+   8:   034080e7                jalr    52(ra) # 38 <main>
+   c:   0000006f                j       c <_start+0xc>
+
+00000010 <sum_to>:
+  10:   02a05063                blez    a0,30 <sum_to+0x20>
+  14:   00150713                addi    a4,a0,1
+  18:   00100793                li      a5,1
+  1c:   00000513                li      a0,0
+  20:   00f50533                add     a0,a0,a5
+  24:   00178793                addi    a5,a5,1
+  28:   fee79ce3                bne     a5,a4,20 <sum_to+0x10>
+  2c:   00008067                ret
+  30:   00000513                li      a0,0
+  34:   00008067                ret
+
+00000038 <main>:
+  38:   fe010113                addi    sp,sp,-32 # ffe0 <__global_pointer$+0xe780>
+  3c:   00112e23                sw      ra,28(sp)
+  40:   00a00513                li      a0,10
+  44:   00000097                auipc   ra,0x0
+  48:   fcc080e7                jalr    -52(ra) # 10 <sum_to>
+  4c:   00a12623                sw      a0,12(sp)
+  50:   00c12503                lw      a0,12(sp)
+  54:   01c12083                lw      ra,28(sp)
+  58:   02010113                addi    sp,sp,32
+  5c:   00008067                ret
+
+```
+
+
+#### step 1 : RV32I **ISA**. (pen and paper)
 - write the ISA, 
 - write the test vectors, 
 - write the Python model, 
