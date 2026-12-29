@@ -21,6 +21,16 @@ code .
 
 The Linux files are visible in Explorer at `\\wsl.localhost\Ubuntu-24.04\home\<you>\hopper` (there's also a "Linux" entry in the sidebar). That's fine for viewing. Do your editing through VS Code in WSL mode.
 
+
+## github.
+open the the built-in terminal (Ctrl + Shift + ù)
+```bash
+git add -A
+git commit -m "hopper"
+git push
+```
+
+
 ### some resources.
 - https://github.com/0BAB1/HOLY_CORE_COURSE/blob/master/0_single_cycle_edition/single_cycle_edition.md
 - https://ecrionix.org/riscv-from-scratch/
@@ -29,12 +39,6 @@ The Linux files are visible in Explorer at `\\wsl.localhost\Ubuntu-24.04\home\<y
 - https://github.com/verilog-meetup/systemverilog-homework
 
 
-## github.
-open the the built-in terminal (Ctrl + Shift + ù)
-```bash
-cd ~/hopper
-code .
-```
 
 
 
