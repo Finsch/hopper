@@ -31,7 +31,7 @@ git push
 ```
 
 
-### some resources.
+# some resources.
 - https://github.com/0BAB1/HOLY_CORE_COURSE/blob/master/0_single_cycle_edition/single_cycle_edition.md
 - https://ecrionix.org/riscv-from-scratch/
 
@@ -39,7 +39,7 @@ git push
 - https://github.com/verilog-meetup/systemverilog-homework
 
 
-
+- https://msyksphinz-self.github.io/riscv-isadoc/#_add
 
 
 # Dec 2026.
@@ -113,7 +113,7 @@ We'll then fork that repo to build :
     - GTKWave
     - git
     make sure to create a Python virtual environment 
-read **docs/0a-toolchain-setup.md** for more details.
+read [docs](docs/0a-toolchain-setup.md) for more details.
 
 ##### 0b. check the tools. (sanity checks)
 (def) sanity check : a quick, basic test 
@@ -231,12 +231,61 @@ make clean
 
 
 
-##### GCC RISC-V (cross-compiler)
+###### GCC RISC-V (cross-compiler)
+
+the processor can only read numbers. an instruction is a 32 bits number stored in memory. for example, 00a00513 can mean "put 10 in the resgister a0".
+
+writing a program only in "numbers" (hex) is possible but very arduous. Us, we just want to write `s = s + i`
+
+so we need a translator : from C (readable by human) to "numbers" (readable by the processor). that's what the cross compiler GCC RISC-V is used for. 
+
+compiler vs linker
+- compiler : translate from C to proc langage (c -> asm -> machine code with holes)
+- linker (*édition de liens* in French) : assemble the pieces and assign an address to each. it takes the translated files, places them end-to-end in memory, and fills in the gaps : the main function is at address 0x38, so the jump to main shhould point to 0x38
+
+compiler : 
+```C
+for (int i = 1; i <= n; i++)  s += i;
+```
+becomes 
+
+```bash
+# i => a5, a4; s => a0
+.L3:  add   a0, a0, a5      # s += i
+      addi  a5, a5, 1       # i++
+      bne   a5, a4, .L3     # restart if i != n+1
+```
+
+notes
+```bash
+add res, in1, in2 # res = in1 + in2
+```
+gcc (asm) -> as (hex) -> ld (main)
 
 
 
+1. Prepare:   
+    **cocotb** loads *`sum.bin`* into the simulated *memory*, starts the *clock*, and performs a *reset*.
+
+2. Run:       
+    The **CPU** runs *on its own*: it reads the instruction at the PC address,
+    executes it, moves on to the next one…
+    cocotb simply waits (`await`) and monitors—
+    for example, checking "is the PC stuck at 0x0C?"
+
+3. Verify:    
+    cocotb reads the CPU state: is register `a0 == 55`? 
+    → PASS or FAIL.
+
+Later, a third component will be added: **the Python model** from step 2. Instead of simply checking "a0 == 55" at the end, cocotb will run the same program both in the model and on the simulated CPU, comparing the two after every instruction. If at any point they disagree, we will know exactly which instruction contains the bug.
 
 
+for now, 
+we do not verify that the program actually calculates 55. For that, we will need a processor to execute it: first our *Python model* (step 2), and then our *CPU* written in SystemVerilog (step 8).
+
+In short: the `verilator_cocotb` sanity check proves that we know how to simulate and test a circuit, while `riscv_gcc` proves that we know how to create programs for our future processor. Together, these form the two halves we will need.
+
+[notes](arxiv/notes/sanity-riscv-gcc.md)
 
 
 #### step 3 : RV32I **ISA**. (pen and paper)
