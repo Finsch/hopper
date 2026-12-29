@@ -4,10 +4,65 @@
 
 # TODO.
 0. [x] toolchain setup & test
+    - WSL2, Verilator, cocotb, GCC RISC-V
 
-1. [ ] RISC-V ISA (pen and paper)
+1. [ ] RISC-V ISA (pen and paper) - ongoing
 
-2. [ ] 
+2. [ ] Python golden model
+3. [ ] RISC-V official conformance tests + CI
+4. [ ] dev RTL
+    4.1. [ ] ALU
+    4.1. [ ] Register file
+    4.1. [ ] DECODER
+    4.1. [ ] single-cycle CPU
+        PC, ifetch, load/store, branch/jump
+5. [ ] run `sum.c` on the newly built CPU  
+    compare to the golden model
+6. [ ] CSRs (exceptions, interrupts)
+
+**phase 1** deliverable : valide single-cycle RV32I CPU.
+
+next...
+*phase 2* : 5-stage pipeline
+    - IF/ID/EX/MEM/WB
+    - forward unit, hazard detection, stalls, flushes
+    - branch handling, PC redirection
+    - validation vs single-cycle CPU and Python model
+    - Performance tracker??? comparative benchmarks
+phase 3 : more CPU optimization??
+    - static branch prediction, 2-bit dynamic predictor, BTB
+    - barrel shifter, ALU, critical path optimization
+    - RV32M?????
+**phase 4** : basic SoC
+    - system Bus
+    - RAM, ROM
+    - UART, Timer, GPIO, Interrupt Controller
+    -xx
+    - boot ROM, linker script, startup code
+    - C programs with "printf" over UART, integration tests
+**phase 5** : validation and FPGA preparation
+    - full regression suite
+    - synthesis, ressource and timing analysis
+    - FPGA constraints, reproducible demos
+    - Technical documentation → **rv32-core v1.0**
+Tang Nano 20K +
+    buttons, plaque d'essai (5-10€)
+    MIDI circuit (5€) + clavier MIDI 
+    écran hdmi (any recent screen will do)
+    haut-parleur (2€) ou son par hdmi
+
+
+**phase 6** : game console
+    - simple games : Pong, Snake, Breakout
+**phase 7** : synthesizer 
+    - just synthesizer not full audio console
+
+[docs](docs/TODO.md)
+
+                       ┌──► + VGA, mémoire vidéo, boutons  ──────────► Console de jeux
+Phase 1 (CPU) ──► SoC de base ──► FPGA ──┤
+                       └──► + RV32M, sortie audio, FIFO, MIDI ─────► Synthétiseur
+
 
 
 # get started. 

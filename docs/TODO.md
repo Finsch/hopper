@@ -13,12 +13,12 @@ get refined when we reach them. Tick boxes as work lands in the repo.
 - [x] Sanity checks: `sanity/verilator_cocotb`, `sanity/riscv_gcc`
 - [x] Guide: [00-toolchain-setup.md](00-toolchain-setup.md)
 
-### Step 01 — RV32I ISA on paper
-- [ ] Registers `x0`–`x31` and ABI names
-- [ ] The 6 instruction formats: R, I, S, B, U, J — field positions, immediate encoding
-- [ ] The ~40 RV32I instructions, grouped by function
-- [ ] Hand-decode instructions from `sanity/riscv_gcc/sum.dump`
-- [ ] Deliverable: `docs/01-rv32i-isa.md` (no code)
+### Step 01 — RV32I ISA on paper ✅
+- [x] Registers `x0`–`x31` and ABI names
+- [x] The 6 instruction formats: R, I, S, B, U, J — field positions, immediate encoding
+- [x] The 40 RV32I instructions, grouped by function
+- [x] Hand-decode instructions from `sanity/riscv_gcc/sum.dump`
+- [x] Deliverable: [01-rv32i-isa.md](01-rv32i-isa.md) (no code)
 
 ### Step 02 — Python instruction-set simulator (golden model)
 - [ ] Memory model: little-endian, byte / half-word / word access
@@ -83,6 +83,11 @@ get refined when we reach them. Tick boxes as work lands in the repo.
 - [ ] C programs with `printf` over UART, integration tests
 
 ## Phase 5 — Validation and FPGA preparation
+Target board: **Sipeed Tang Nano 20K** (Gowin GW2AR-18: 20,736 LUT4, 828 Kbit BSRAM,
+48 DSP multipliers, 64 Mbit SDRAM, HDMI, onboard USB-JTAG + USB-UART).
+- [ ] Synthesis flow: Gowin EDA (education) or Yosys + nextpnr; `sv2v` if needed
+- [ ] Handle synchronous block RAM (single-cycle CPU assumes async read)
+- [ ] Clocks: onboard oscillator → PLL; keep vendor primitives in a thin wrapper
 - [ ] Full regression suite
 - [ ] Synthesis, resource and timing analysis
 - [ ] FPGA constraints, reproducible demos
