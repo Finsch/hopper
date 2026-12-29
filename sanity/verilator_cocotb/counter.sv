@@ -4,14 +4,15 @@ module counter #(
     parameter int WIDTH = 8
 ) (
     input logic              clk,
-    input logic              rst, // synchronous, active-high reset
-    input logic              en, // count only when en = 1
+    input logic              reset, // synchronous, active-high reset
+    input logic              enable, // count only when enable = 1
 
     output logic [WIDTH-1:0] count
 );
 
     always_ff @(posedge clk) begin
-        if (rst) count <= '0;
-        else if (en) count <= count + 1;
+        if (reset) count <= '0;
+        else if (enable) count <= count + 1;
     end
 endmodule
+
