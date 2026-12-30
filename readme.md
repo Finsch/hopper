@@ -13,7 +13,7 @@ This is a learning project. Each step is documented (rather chaotically) is the 
     see [toolchain setup guide](docs/00-toolchain-setup.md)  
 
 
-## **live todo list**. ⌛
+## **Live todo list**. ⌛
  
 - [ ] **Step 1 — RV32I ISA** (paper and paper) - (ongoing)  🟠  
     - Read and understand the ISA specification  
@@ -25,9 +25,9 @@ This is a learning project. Each step is documented (rather chaotically) is the 
 - step 4 : SV implementation (single cycle CPU) => run `sum.c`  
 - step 5 : CSRs (exceptions, interrupts)
 
-**deliverable** : a working single cycle RV32I CPU 
+**Deliverable** : a working single cycle RV32I CPU 
 
-## project phases. 🗓️
+## Project phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟠
     - 32-bit integer architecture
