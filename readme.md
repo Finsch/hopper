@@ -17,7 +17,7 @@ This is a learning project. Each step is documented (rather chaotically) in the 
  
 - [ ] **Step 1 — RV32I ISA** (paper and paper) - (ongoing)  🟠  
     - Read and understand the ISA specification  
-    - Documentation : [The RISC-V Instruction Set Manual, Volume I: Unprivileged ISA, chapter "RV32I Base Integer Instruction Set"](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
+    - Documentation : [The RISC-V Instruction Set Manual](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
     - Deliverable: [`01-rv32i-isa.md`](01-rv32i-isa.md)  
 
 --
