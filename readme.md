@@ -26,12 +26,12 @@ this is a learning project, each step is documented (rather chaotically) is the 
 ## the phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟠  
-    32 bits, integer instructions, no multiplications, float for now.  
+    32 bits, integer instructions, no multiplications or float, for now.  
 
 - **phase 2** : SoC  
     system bus  
-    ram, rom  
-    uart, timer, gpio, ic  
+    memory : ram, rom  
+    peripherals : uart, timer, gpio, interrupt controller  
 - *phase 3* : validation and fpga implementation    
     full regression suite  
     synthesis, resource, and timing analysis  
