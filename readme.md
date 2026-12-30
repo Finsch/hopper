@@ -15,7 +15,7 @@ this is a learning project, each step is documented (rather chaotically) is the 
 - [/] RV32I ISA (paper and paper)  
     deliverable : 01-rv32i-isa.md
 
----
+--
 - step 2 : python golden model
 - step 3 : conformance tests + CI
 - step 4 : SV dev (single cycle CPU) => run sum.c
@@ -23,7 +23,7 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 **deliverable** : single cycle RV32I CPU 
 
-### the phases. 🗓️
+## the phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟠  
     32 bits, integer instructions, no multiplications, float for now.  
