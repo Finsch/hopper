@@ -1,71 +1,5 @@
-# ROADMAP.
-1. [ ] 
 
-
-# TODO.
-0. [x] toolchain setup & test
-    - WSL2, Verilator, cocotb, GCC RISC-V
-
-1. [ ] RISC-V ISA (pen and paper) - ongoing
-
-2. [ ] Python golden model
-3. [ ] RISC-V official conformance tests + CI
-4. [ ] dev RTL
-    4.1. [ ] ALU
-    4.1. [ ] Register file
-    4.1. [ ] DECODER
-    4.1. [ ] single-cycle CPU
-        PC, ifetch, load/store, branch/jump
-5. [ ] run `sum.c` on the newly built CPU  
-    compare to the golden model
-6. [ ] CSRs (exceptions, interrupts)
-
-**phase 1** deliverable : valide single-cycle RV32I CPU.
-
-next...
-*phase 2* : 5-stage pipeline
-    - IF/ID/EX/MEM/WB
-    - forward unit, hazard detection, stalls, flushes
-    - branch handling, PC redirection
-    - validation vs single-cycle CPU and Python model
-    - Performance tracker??? comparative benchmarks
-phase 3 : more CPU optimization??
-    - static branch prediction, 2-bit dynamic predictor, BTB
-    - barrel shifter, ALU, critical path optimization
-    - RV32M?????
-**phase 4** : basic SoC
-    - system Bus
-    - RAM, ROM
-    - UART, Timer, GPIO, Interrupt Controller
-    -xx
-    - boot ROM, linker script, startup code
-    - C programs with "printf" over UART, integration tests
-**phase 5** : validation and FPGA preparation
-    - full regression suite
-    - synthesis, ressource and timing analysis
-    - FPGA constraints, reproducible demos
-    - Technical documentation → **rv32-core v1.0**
-Tang Nano 20K +
-    buttons, plaque d'essai (5-10€)
-    MIDI circuit (5€) + clavier MIDI 
-    écran hdmi (any recent screen will do)
-    haut-parleur (2€) ou son par hdmi
-
-
-**phase 6** : game console
-    - simple games : Pong, Snake, Breakout
-**phase 7** : synthesizer 
-    - just synthesizer not full audio console
-
-[docs](docs/TODO.md)
-
-                       ┌──► + VGA, mémoire vidéo, boutons  ──────────► Console de jeux
-Phase 1 (CPU) ──► SoC de base ──► FPGA ──┤
-                       └──► + RV32M, sortie audio, FIFO, MIDI ─────► Synthétiseur
-
-
-
-# get started. 
+#### get started. 
 
 1. open WSL
 2. open VS code with : 
@@ -79,8 +13,8 @@ code .
 
 The Linux files are visible in Explorer at `\\wsl.localhost\Ubuntu-24.04\home\<you>\hopper` (there's also a "Linux" entry in the sidebar). That's fine for viewing. Do your editing through VS Code in WSL mode.
 
+##### github.
 
-## github.
 open the the built-in terminal (Ctrl + Shift + ù)
 ```bash
 git add -A
@@ -89,7 +23,7 @@ git push
 ```
 
 
-# some resources.
+##### some resources.
 - https://github.com/0BAB1/HOLY_CORE_COURSE/blob/master/0_single_cycle_edition/single_cycle_edition.md
 - https://ecrionix.org/riscv-from-scratch/
 
@@ -103,7 +37,7 @@ git push
 # Dec 2026.
 ## w53.
 
-### wed 29 dec 2026. 09h27. w53. 
+### tue 29 dec 2026. 09h27. w53. 
 - resume the project from Nov 15. 
 - what I did : set-up, 1st tests. 
 
@@ -395,7 +329,39 @@ Disassembly of section .text:
 - write the SV code, 
 - compare the outputs.
 
+### wed 30 dec 2026. 11h20. w53. 
 
+#### today todo list. 
+
+- [/] clear RV32I ISA (paper and paper)
+    deliverable : 01-rv32i-isa.md
+
+next steps. 
+- step 2 : python golden model
+- step 3 : conformance tests + CI
+- step 4 : SV dev (single cycle CPU) => run sum.c
+- step 5 : CSRs (exceptions, interrupts)
+deliverable : single cycle RV32I CPU
+
+- phase 2 : SoC
+    system bus
+    ram, rom
+    uart, timer, gpio, ic
+- phase 3 : validation and fpga implementation
+    full regression suite
+    synthesis, resource, and timing analysis
+    fpga constraints, reproductible demos
+    fpga implementation : tang nano 20k
+- phase 4 : game console
+    pong, snake, breakout
+    space invaders
+- phase 5 : synthesizer
+
+- phase 2b : 5-stage pipeline
+    IF-ID-EX-MEM-WB
+    forward, hazard detection, stalls, flushes
+    branch handling, PC redirection
+    comparative benchmarks
 
 
 
