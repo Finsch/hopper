@@ -1,39 +1,4 @@
 
-#### get started. 
-
-1. open WSL
-2. open VS code with : 
-```bash
-cd ~/hopper
-code .
-```
-3. to open the the built-in terminal (Ctrl + Shift + ù)
-    `source .venv/bin/activate` (do this in every new terminal)
-4. python interpreter : run `Ctrl+Shift+P` → _Python: Select Interpreter_ → `.venv/bin/python`, so VS Code uses your project's Python environment.
-
-The Linux files are visible in Explorer at `\\wsl.localhost\Ubuntu-24.04\home\<you>\hopper` (there's also a "Linux" entry in the sidebar). That's fine for viewing. Do your editing through VS Code in WSL mode.
-
-##### github.
-
-open the the built-in terminal (Ctrl + Shift + ù)
-```bash
-git add -A
-git commit -m "hopper"
-git push
-```
-
-
-##### some resources.
-- https://github.com/0BAB1/HOLY_CORE_COURSE/blob/master/0_single_cycle_edition/single_cycle_edition.md
-- https://ecrionix.org/riscv-from-scratch/
-
-- https://github.com/openhwfoundation/cv32e40p/tree/master
-- https://github.com/verilog-meetup/systemverilog-homework
-
-
-- https://msyksphinz-self.github.io/riscv-isadoc/#_add
-
-
 # Dec 2026.
 ## w53.
 
@@ -363,6 +328,53 @@ deliverable : single cycle RV32I CPU
     branch handling, PC redirection
     comparative benchmarks
 
+#### rv32i isa.
+12h39. 
+
+this session objective : understand each line of sum.dump
+
+```bash
+pablo@Ink:~/hopper/sanity/riscv_gcc$ cat sum.dump
+ 
+sum.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00000000 <_start>:
+   0:   00010137                lui     sp,0x10
+   4:   00000097                auipc   ra,0x0
+   8:   034080e7                jalr    52(ra) # 38 <main>
+   c:   0000006f                j       c <_start+0xc>
+
+00000010 <sum_to>:
+  10:   02a05063                blez    a0,30 <sum_to+0x20>
+  14:   00150713                addi    a4,a0,1
+  18:   00100793                li      a5,1
+  1c:   00000513                li      a0,0
+  20:   00f50533                add     a0,a0,a5
+  24:   00178793                addi    a5,a5,1
+  28:   fee79ce3                bne     a5,a4,20 <sum_to+0x10>
+  2c:   00008067                ret
+  30:   00000513                li      a0,0
+  34:   00008067                ret
+
+00000038 <main>:
+  38:   fe010113                addi    sp,sp,-32 # ffe0 <__global_pointer$+0xe780>
+  3c:   00112e23                sw      ra,28(sp)
+  40:   00a00513                li      a0,10
+  44:   00000097                auipc   ra,0x0
+  48:   fcc080e7                jalr    -52(ra) # 10 <sum_to>
+  4c:   00a12623                sw      a0,12(sp)
+  50:   00c12503                lw      a0,12(sp)
+  54:   01c12083                lw      ra,28(sp)
+  58:   02010113                addi    sp,sp,32
+  5c:   00008067                ret
+
+```
+
+
+official documentation : 
 
 
 
@@ -378,13 +390,33 @@ deliverable : single cycle RV32I CPU
 
 
 
-#### step 4 : **Python** model
 
-#### step 4 : automated *CI/CD* testing with Github (RISC-V official test suite)
 
-#### step 5 : monocycle CPU in **SV**
 
-#### step 6 : exceptions and interrupts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### step 2 : **Python** golden model
+### step 3 : automated *CI/CD* testing with Github (RISC-V official test suite)
+### step 4 : single-cycle CPU dev in **SV**
+### step 5 : exceptions and interrupts
 
 
 
