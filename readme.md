@@ -38,16 +38,21 @@ This is a learning project. Each step is documented (rather chaotically) is the 
     - System bus
     - RAM and ROM
     - UART, timer, GPIO and interrupt controller  
+
 - *phase 3* : validation and fpga implementation
     - Full regression test suite
     - Synthesis, resource and timing analysis
     - FPGA constraints
     - Reproducible demos
     - Target board: **Tang Nano 20K**
-- **phase 4** : game console    
+ 
+
+- **phase 4** : game console 🎮  
     - Pong, Snake, Breakout
     - Space Invaders
-- **phase 5** : synthesizer    
+
+- **phase 5** : synthesizer 🎹  
+
 
 - *phase 2b?* : 5-stage pipeline  
     - IF → ID → EX → MEM → WB
