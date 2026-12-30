@@ -4,13 +4,13 @@ building a rv32i core from scratch, using SystemVerilog, verified with Verilator
 this is a learning project, each step is documented (rather chaotically) is the [journal de bord](journal-de-bord.md).
 
 
-#### achievements. 🎯
+## achievements. 🎯
 
 0. [x] toolchain setup (29/12/26)
     - WSL2, Verilator, cocotb, gcc risc-v
     - sanity checks
 
-#### **live todo list**. ⌛
+## **live todo list**. ⌛
  
 - [/] RV32I ISA (paper and paper)  
     deliverable : 01-rv32i-isa.md
@@ -23,7 +23,7 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 **deliverable** : single cycle RV32I CPU 
 
-##### the phases. 🗓️
+### the phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟠  
     32 bits, integer instructions, no multiplications, float for now.  
