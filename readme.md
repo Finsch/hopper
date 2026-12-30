@@ -12,7 +12,7 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 ## **live todo list**. ⌛
  
-- [/] RV32I ISA (paper and paper)  
+- [/] RV32I ISA (paper and paper) - (ongoing)  🟠  
     deliverable : 01-rv32i-isa.md
 
 --
