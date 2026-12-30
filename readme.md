@@ -6,13 +6,13 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 #### achievements. 🎯
 
-0. [x] toolchain setup & test (29/12/26)
+0. [x] toolchain setup (29/12/26)
     - WSL2, Verilator, cocotb, gcc risc-v
     - sanity checks
 
 #### **live todo list**. ⌛
  
-- [/] RV32I ISA (paper and paper)
+- [/] RV32I ISA (paper and paper)  
     deliverable : 01-rv32i-isa.md
 
 ---
@@ -25,24 +25,24 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 ##### the phases. 🗓️
 
-- **phase 1** : single-cycle rv32i (ongoing)  🟠
+- **phase 1** : single-cycle rv32i (ongoing)  🟠  
     32 bits, integer instructions, no multiplications, float for now.
 
-- **phase 2** : SoC
+- **phase 2** : SoC  
     system bus
     ram, rom
     uart, timer, gpio, ic
-- *phase 3* : validation and fpga implementation
+- *phase 3* : validation and fpga implementation  
     full regression suite
     synthesis, resource, and timing analysis
     fpga constraints, reproductible demos
     fpga implementation : tang nano 20k
-- **phase 4** : game console
+- **phase 4** : game console  
     pong, snake, breakout
     space invaders
-- **phase 5** : synthesizer
+- **phase 5** : synthesizer  
 
-- *phase 2b?* : 5-stage pipeline
+- *phase 2b?* : 5-stage pipeline  
     IF-ID-EX-MEM-WB
     forward, hazard detection, stalls, flushes
     branch handling, PC redirection
