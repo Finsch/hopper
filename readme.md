@@ -6,10 +6,9 @@ this is a learning project, each step is documented (rather chaotically) is the 
 
 #### achievements. 🎯
 
-0. [x] toolchain setup & test 
+0. [x] toolchain setup & test (29/12/26)
     - WSL2, Verilator, cocotb, gcc risc-v
     - sanity checks
-finished : tue 29 dec 2026. 15h29.
 
 #### **live todo list**. ⌛
  
