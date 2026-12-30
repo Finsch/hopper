@@ -105,7 +105,7 @@ We'll then fork that repo to build :
     - GTKWave
     - git
     make sure to create a Python virtual environment 
-read [docs](docs/0a-toolchain-setup.md) for more details.
+read [docs](docs/00-toolchain-setup.md) for more details.
 
 ##### 0b. check the tools. (sanity checks)
 (def) sanity check : a quick, basic test 
