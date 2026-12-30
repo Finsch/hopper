@@ -2,7 +2,7 @@
 
 Building a **rv32i core from scratch** using SystemVerilog, verified with Verilator + cocotb, and targeted for FPGA implementation. 
 
-This is a learning project. Each step is documented (rather chaotically) in the [journal de bord](arxiv/99-journal-de-bord.md).
+This is a learning project. Each step is documented (rather chaotically) in the [journal de bord](docs/99-journal-de-bord.md).
 
 
 ## Achievements. 🎯
