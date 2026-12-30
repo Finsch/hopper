@@ -2,8 +2,8 @@
 
 ## entries. 
 
-- day 001 : [tue 29 dec 2026. 09h27.](journal-entries/2026-12-29.md)
-- day 002 : [wed 30 dec 2026. 11h20.](journal-entries/2026-12-30.md)
+- day 001 : [tue 29 dec 2026. 09h27.](../arxiv/journal-entries/2026-12-29.md)
+- day 002 : [wed 30 dec 2026. 11h20.](../arxiv/journal-entries/2026-12-30.md)
 
 
 
