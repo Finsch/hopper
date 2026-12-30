@@ -29,7 +29,7 @@ This is a learning project. Each step is documented (rather chaotically) in the 
 
 ## Project phases. 🗓️
 
-- **phase 1** : single-cycle rv32i (ongoing)  🟠
+- **phase 1** : single-cycle rv32i (ongoing)  🟧
     - 32-bit integer architecture
     - RV32I base instruction set
     - No multiplication or floating-point extensions for now
