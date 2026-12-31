@@ -15,7 +15,7 @@ This is a learning project. Each step is documented (rather chaotically) in the 
 
 ## **Live todo list**. ⌛
  
-- [ ] **Step 1 — RV32I ISA** (paper and paper) - (ongoing)  🟠  
+- [ ] **Step 1 — RV32I ISA** (pen and paper) - (ongoing)  🟠  
     - Read and understand the ISA specification  
     - Documentation : [The RISC-V Instruction Set Manual](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
     - Deliverable: [`01-rv32i-isa.md`](01-rv32i-isa.md)  
@@ -28,7 +28,7 @@ This is a learning project. Each step is documented (rather chaotically) in the 
 
 **Deliverable** : a working single cycle RV32I CPU 
 
-## Project phases. 🗓️
+## Next phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟧
     - 32-bit integer architecture
