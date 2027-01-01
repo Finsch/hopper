@@ -28,6 +28,12 @@ This is a learning project. Each step is documented (rather chaotically) in the 
 
 **Deliverable** : a working single cycle RV32I CPU 
 
+## side quests. 🗡️
+1. [ ] FSM graphic designer (local based of course)
+2. [ ] Hardware graphic designer (like draw.io)
+3. [ ] Anki flashcards for HW design, SV, low-latency, FPGA and HFT
+
+
 ## Next phases. 🗓️
 
 - **phase 1** : single-cycle rv32i (ongoing)  🟧
